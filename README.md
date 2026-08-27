@@ -1,0 +1,2 @@
+# noteai
+note ai
